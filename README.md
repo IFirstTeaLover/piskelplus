@@ -1,4 +1,4 @@
-Piskel 
+PiskelPlus 
 ======
 
 [![E2E Tests](https://github.com/piskelapp/piskel/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/piskelapp/piskel/actions/workflows/ci.yml)
@@ -10,26 +10,6 @@ It is the editor used in **[piskelapp.com](https://www.piskelapp.com)**.
   src="https://screenletstore.appspot.com/img/95aaa0f0-37a4-11e7-a652-7b8128ce3e3b.png"
   title="Piskel editor screenshot"
   width="500">
-
-## About Piskel
-
-### Built with
-
-The Piskel editor is purely built in **JavaScript, HTML and CSS**.
-
-We also use the following **libraries** :
-* [spectrum](https://github.com/bgrins/spectrum) : awesome standalone colorpicker
-* [gifjs](https://jnordberg.github.io/gif.js/) : generate animated GIFs in javascript, using webworkers
-* [supergif](https://github.com/buzzfeed/libgif-js) : modified version of SuperGif to parse and import GIFs
-* [jszip](https://github.com/Stuk/jszip) : create, read and edit .zip files with Javascript
-* [canvas-toBlob](https://github.com/eligrey/canvas-toBlob.js/) : shim for canvas toBlob
-* [jquery](https://jquery.com/) : used sporadically in the application
-* [bootstrap-tooltip](https://getbootstrap.com/javascript/#tooltips) : nice tooltips
-* [playwright](https://playwright.dev/): End to end testing, and [visual tests](tests/e2e/playwright/visual/README.md)
-
-As well as some **icons** from the [Noun Project](https://thenounproject.com/) :
-* Folder by Simple Icons from The Noun Project
-* (and probably one or two others)
 
 ### Browser Support
 
