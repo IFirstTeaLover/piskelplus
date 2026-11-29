@@ -1,0 +1,16 @@
+.transformations-container {
+  flex-shrink: 0;
+}
+
+.transformations-container .tools-wrapper {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 5px;
+  height: auto;
+  padding: 5px;
+
+  /* Override the float:left set on tools-wrapper in layout.css; */
+  float: initial;
+}

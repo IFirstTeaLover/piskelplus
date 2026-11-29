@@ -1,0 +1,234 @@
+/**
+ * Animated preview styles.
+ */
+
+.preview-container {
+  flex-shrink: 0;
+
+  border: 0 Solid black;
+  border-radius: 1.5em;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+  font-size: 10px;
+}
+
+.preview-container .canvas-container {
+  overflow: hidden;
+}
+
+.preview-container canvas {
+  border: 0 Solid transparent;
+}
+
+.canvas-container .animated-preview-canvas-background {
+  position: relative;
+  height: 100%;
+}
+
+#animated-preview-container {
+  background: #333;
+  border-radius: 1.5em;
+  overflow: hidden;
+}
+
+.canvas-container-wrapper {
+  box-sizing: border-box;
+  height: 200px;
+  width: 200px;
+  padding: 0.5em;
+  border-radius: 1.5em;
+  overflow: hidden;
+}
+
+#animated-preview-canvas-container {
+  border-radius: calc(1.5em - 0.5em);
+}
+
+.preview-container .background-image-frame-container {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  background-position: center;
+}
+
+.display-fps {
+  float: left;
+  color: #aaa;
+  font-size: 12px;
+  min-width: 55px;
+  vertical-align: bottom;
+  line-height: 26px;
+}
+
+.range-fps {
+  overflow: hidden;
+  width: 100px;
+  height: 26px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.preview-toggle-onion-skin {
+  font-size: 2rem;
+  color: #aaa;
+  float: left;
+  line-height: 26px;
+  height: 100%;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-right: 1px solid #222;
+  transition: 0.2s linear;
+  cursor: pointer;
+}
+
+.preview-toggle-onion-skin:hover {
+  color: white;
+}
+
+.preview-toggle-onion-skin-enabled,
+.preview-toggle-onion-skin-enabled:hover {
+  color: var(--highlight-color);
+}
+
+.preview-contextual-actions {
+  position: absolute;
+  z-index: 500;
+  right: 10px;
+  top: 10px;
+
+  cursor: pointer;
+
+  opacity: 0;
+  transition:
+    0.3s opacity,
+    0.3s border-color;
+}
+
+.minimap-container:hover .preview-contextual-actions {
+  opacity: 1;
+}
+
+.preview-contextual-action {
+  float: left;
+
+  box-sizing: border-box;
+  width: 28px;
+  height: 28px;
+  line-height: 24px;
+  margin: 0 5px;
+
+  border: 2px solid white;
+  border-radius: 0.5em;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+
+  font-size: 11px;
+  font-weight: bold;
+  font-family: Tahoma;
+  text-align: center;
+}
+
+.preview-contextual-action-hidden {
+  display: none;
+}
+
+.preview-contextual-action:hover {
+  color: var(--highlight-color);
+  border-color: var(--highlight-color);
+}
+
+/**
+ * If the icon represents an enabled state, the border should always be gold.
+ */
+.preview-contextual-action-enabled {
+  color: var(--highlight-color);
+  border-color: var(--highlight-color);
+}
+
+/**
+ * Drop-down in preview size selection
+ */
+.preview-drop-down {
+  float: left;
+  position: relative;
+  width: 28px;
+  min-height: 28px;
+  margin: 0 5px;
+}
+
+.preview-drop-down.preview-drop-down-disabled {
+  opacity: 0.5;
+}
+
+.preview-disable-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+.preview-drop-down.preview-drop-down-disabled .preview-disable-overlay {
+  display: block;
+  z-index: 10;
+}
+
+.preview-drop-down .preview-contextual-action {
+  position: relative;
+  margin: 0 0 -100% 0;
+  opacity: 0;
+  background-image: none;
+  transition:
+    opacity linear 0.2s,
+    margin linear 0.2s;
+  transition-delay: 0s, 0.2s;
+  z-index: 1;
+}
+
+.preview-drop-down:hover .preview-contextual-action {
+  margin: 0 0 5px 0;
+  opacity: 1;
+  transition-delay: 0s, 0s;
+}
+
+.preview-drop-down .size-button-selected {
+  opacity: 1;
+  color: gold;
+  border-color: gold;
+  z-index: 5;
+}
+
+.open-popup-preview-button {
+  border: 2px solid white;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.toggle-grid-button.icon-minimap-grid-white,
+.toggle-grid-button.icon-minimap-grid-gold,
+.open-popup-preview-button.icon-minimap-popup-preview-arrow-white {
+  background-position: center;
+  background-size: 20px 20px;
+}
+
+.toggle-grid-button.icon-minimap-grid-white {
+  background-image: url(../img/icons/minimap/minimap-grid-white.svg);
+}
+
+.toggle-grid-button.icon-minimap-grid-gold {
+  background-image: url(../img/icons/minimap/minimap-grid-gold.svg);
+}
+
+.open-popup-preview-button.icon-minimap-popup-preview-arrow-white {
+  background-image: url(../img/icons/minimap/minimap-popup-preview-white.svg);
+}
+
+.open-popup-preview-button:hover {
+  border-color: var(--highlight-color);
+}
+
+/**
+ * The gold icon replaces the white SVG on hover.
+ */
+.icon-minimap-popup-preview-arrow-white:hover {
+  background-image: url(../img/icons/minimap/minimap-popup-preview-gold.svg);
+  background-position: center;
+  background-size: 20px 20px;
+}

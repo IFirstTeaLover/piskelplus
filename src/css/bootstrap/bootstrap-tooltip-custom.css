@@ -1,0 +1,62 @@
+.tooltip.in {
+  opacity: 1;
+  filter: alpha(opacity=100);
+  transform: scale(1);
+}
+
+.tooltip {
+  line-height: 20px;
+  opacity: 1;
+  filter: alpha(opacity=100);
+  transform: scale(0.94);
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tooltip.top {
+  transform-origin: 50% 100%;
+}
+
+.tooltip.right {
+  transform-origin: 0 50%;
+}
+
+.tooltip.bottom {
+  transform-origin: 50% 0;
+}
+
+.tooltip.left {
+  transform-origin: 100% 50%;
+}
+
+.tooltip-inner {
+  padding: 5px 10px;
+  background-color: rgba(32, 32, 32, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.24);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+}
+
+.tooltip.top .tooltip-arrow {
+  border-top-color: rgba(32, 32, 32, 0.68);
+}
+
+.tooltip.right .tooltip-arrow {
+  border-right-color: rgba(32, 32, 32, 0.68);
+}
+
+.tooltip.left .tooltip-arrow {
+  border-left-color: rgba(32, 32, 32, 0.68);
+}
+
+.tooltip.bottom .tooltip-arrow {
+  border-bottom-color: rgba(32, 32, 32, 0.68);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tooltip,
+  .tooltip.in {
+    transition: none;
+  }
+}
